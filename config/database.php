@@ -1,15 +1,12 @@
-<?php 
+<?php
 
 $host = "localhost";
 $user = "root";
 $pass = "";
-$db = "secure_login";
+$db   = "secure_login";
 
-$con = mysqli_connect($host, $user, $pass, $db);
+$conn = new mysqli($host, $user, $pass, $db);
 
-
-if($con->connect_error){
-die("Connection Failed: ".$conn->connect_error);
+if ($conn->connect_error) {
+    die("Koneksi gagal: " . $conn->connect_error);
 }
-
-?>
